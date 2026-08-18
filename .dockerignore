@@ -1,0 +1,12 @@
+node_modules
+.git
+__pycache__
+*.pyc
+.vite
+venv
+.env
+upload.py
+mock_ai_pipeline.py
+docker-compose.yml
+scripts
+ai
